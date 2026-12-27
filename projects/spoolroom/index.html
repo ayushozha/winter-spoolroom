@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Spoolroom · Webbing cut planner</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Plan a batch of webbing cuts, compare strategies and check how often the saved lengths could fill the next request.">
+<link rel="preload" as="image" href="assets/reels.png">
+<link rel="preload" as="image" href="assets/rolls.png">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a href="./" class="logo"><span aria-hidden="true">◎</span>Spoolroom</a>
+<nav><button id="plan" aria-current="page">Cut plan</button><button id="replay">Replay</button><button id="model">Model</button></nav></header>
+<main>
+<section id="hero"><h1>Cut the next order.</h1><p>Keep the lengths tomorrow might need.</p></section>
+<section id="workspace">
+<div id="supply"><div class="heading"><h2>Tape on hand</h2><button class="blue" id="edit">Edit stock</button></div>
+<div id="tapes"></div>
+</div>
+<div id="order">
+<h2>Order lengths</h2>
+<form id="request">
+<div id="pieces"></div>
+<button type="button" class="blue" id="add">+ Add length</button>
+<fieldset><legend>Planning method</legend>
+<label><input type="radio" name="policy" value="naive" checked> Best fit</label>
+<label><input type="radio" name="policy" value="best"> Forecast</label></fieldset>
+<button class="action" id="run">Plan cuts <span aria-hidden="true">↗</span></button>
+<p role="status" id="status"></p>
+</form>
+</div></section>
+<footer><p id="context">Any color works · One width · Whole centimeters</p><div><button id="details">See comparison</button><button id="save">Export cuts</button><button id="reset">Reset</button></div></footer>
+</main>
+<dialog id="panel" aria-labelledby="title"><form method="dialog"><button id="close" aria-label="Close">×</button></form><section id="body"></section></dialog>
+<script type="module" src="app.mjs"></script></body></html>

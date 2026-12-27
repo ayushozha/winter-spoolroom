@@ -1,0 +1,17 @@
+{
+  "name": "winter-spoolroom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan today’s webbing cuts while keeping useful lengths for tomorrow’s orders.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/spoolroom/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/spoolroom/cut.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py spoolroom"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
