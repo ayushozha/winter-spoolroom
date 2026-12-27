@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:04.700
+Two ways to cut this order. Both leave the same amount of tape.
+
+00:00:05.150 --> 00:00:08.350
+Which one leaves the lengths you need?
+
+00:00:08.900 --> 00:00:14.350
+In Spoolroom, enter the available rolls and three cuts. Any color will do.
+
+00:00:14.850 --> 00:00:20.250
+Best fit puts each cut on the shortest roll with enough tape left.
+
+00:00:20.750 --> 00:00:26.550
+Forecast looks up nine similar orders, then checks what customers asked for next.
+
+00:00:27.100 --> 00:00:32.200
+Moving one cut from red to yellow keeps two long pieces in stock.
+
+00:00:32.800 --> 00:00:39.450
+On twenty-four unseen examples, the forecast filled twenty-one follow-up orders. Best fit filled twenty.
+
+00:00:39.900 --> 00:00:45.450
+These are simulated orders. Try your own history before trusting a recommendation.
